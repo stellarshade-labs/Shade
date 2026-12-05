@@ -1,6 +1,6 @@
 {
   "name": "stellar-shade-cli",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "type": "module",
   "description": "Shade CLI — private payments on Stellar via stealth addresses (DKSAP)",
   "keywords": [
@@ -31,7 +31,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "stellar-shade": "0.1.0",
+    "stellar-shade": "0.1.1",
     "@stellar/stellar-sdk": "^16.4.1",
     "@noble/hashes": "^1.6.1",
     "@noble/curves": "^1.7.0",

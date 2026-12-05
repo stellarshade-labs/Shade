@@ -1,6 +1,6 @@
 {
   "name": "stellar-shade",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shade — high-level SDK for private payments on Stellar via stealth addresses (DKSAP)",
   "main": "dist/index.cjs",
   "module": "dist/index.js",
